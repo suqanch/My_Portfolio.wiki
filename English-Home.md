@@ -35,5 +35,6 @@ This was a course project for checking climate-related claims against an evidenc
 ## Materials and Contact
 
 - Chinese resume: [PDF](assets/he-zhenyuan-resume-cn.pdf)
+- English resume: [PDF](assets/zhenyuan-he-resume-en.pdf)
 - Email: mileshe2002@gmail.com
 - Code repository: [FactChecking_2025](https://github.com/suqanch/FactChecking_2025)

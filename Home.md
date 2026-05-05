@@ -35,5 +35,6 @@
 ## 资料与联系方式
 
 - 中文简历：[PDF](assets/he-zhenyuan-resume-cn.pdf)
+- 英文简历：[PDF](assets/zhenyuan-he-resume-en.pdf)
 - 邮箱：mileshe2002@gmail.com
 - 代码仓库：[FactChecking_2025](https://github.com/suqanch/FactChecking_2025)
