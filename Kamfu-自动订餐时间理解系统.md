@@ -74,11 +74,6 @@
 
 这个项目给我的一个经验是，业务系统里的 NLP 模块不一定需要最复杂的模型。更重要的是把任务边界拆清楚，让每一步都能被测试、修正和解释。尤其在数据量不大的场景里，可维护的流程往往比一次性端到端输出更可靠。
 
-## 相关材料
-
-- 技术文档：[kamfu-time-ner-doc.docx](assets/kamfu-time-ner-doc.docx)
-- 测试数据与结论：[kamfu-test-data.xlsx](assets/kamfu-test-data.xlsx)
-- 项目流程图：见本页图片。
 
 ## 参考链接
 
