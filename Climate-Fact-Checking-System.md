@@ -4,7 +4,7 @@
 
 This was a course project on climate misinformation. The goal was to find useful evidence for a climate-related claim from an evidence collection of around 1.2 million passages, and then judge whether the claim was supported by that evidence.
 
-![FactChecking pipeline](assets/factchecking-pipeline.svg)
+![FactChecking pipeline](assets/factchecking-pipeline-en.svg)
 
 ## Background and Motivation
 

@@ -34,14 +34,14 @@
 
   <line class="arrow" x1="515" y1="190" x2="577" y2="190"/>
 
-  <rect class="box" x="590" y="92" width="230" height="196"/>
+  <rect class="box" x="590" y="92" width="260" height="196"/>
   <text class="title" x="622" y="130">混合召回</text>
   <text class="text" x="622" y="164">BM25 Top-100</text>
   <text class="text" x="622" y="194">MiniLM bi-encoder Top-100</text>
   <text class="text" x="622" y="224">合并候选证据</text>
   <text class="small" x="622" y="254">方案 A 对照: FAISS + SimCSE</text>
 
-  <line class="arrow" x1="820" y1="190" x2="882" y2="190"/>
+  <line class="arrow" x1="850" y1="190" x2="882" y2="190"/>
 
   <rect class="box accent" x="895" y="110" width="215" height="160"/>
   <text class="title" x="927" y="148">重排与判别</text>

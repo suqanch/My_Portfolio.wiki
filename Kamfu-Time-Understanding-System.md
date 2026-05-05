@@ -6,7 +6,7 @@ This project was part of my internship at the AI Big Data Department of Guangdon
 
 My work was to recognize these expressions and convert them into standardized dates that the system could use. The final solution did not rely on a large end-to-end model. Instead, I decomposed the problem into three steps: extract time-related entities, determine whether entities should be combined, and normalize the resulting expression into a date.
 
-![Kamfu time understanding pipeline](assets/kamfu-time-pipeline.svg)
+![Kamfu time understanding pipeline](assets/kamfu-time-pipeline-en.svg)
 
 ## Background and Motivation
 
