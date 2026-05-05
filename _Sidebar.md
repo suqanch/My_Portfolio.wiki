@@ -14,3 +14,4 @@
 - [Kamfu Time Understanding](https://github.com/suqanch/My_Portfolio/wiki/Kamfu-Time-Understanding-System)
 - [Multi-QS Benchmark](https://github.com/suqanch/My_Portfolio/wiki/Multi-QS-Multimodal-Document-QA-and-Evidence-Matching-Benchmark)
 - [Climate Fact-Checking](https://github.com/suqanch/My_Portfolio/wiki/Climate-Fact-Checking-System)
+- [English Resume PDF](assets/zhenyuan-he-resume-en.pdf)
