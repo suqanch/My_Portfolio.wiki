@@ -1,4 +1,4 @@
-# 何贞元 | 数据科学 / NLP / 算法工程 Portfolio
+# 何贞元 | NLP Portfolio
 
 [English Version](https://github.com/suqanch/My_Portfolio/wiki/English-Home)
 
