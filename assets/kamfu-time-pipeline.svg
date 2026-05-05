@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="520" viewBox="0 0 1220 520" role="img" aria-labelledby="title desc">
+  <title id="title">Kamfu time understanding pipeline</title>
+  <desc id="desc">A time understanding pipeline that extracts date and time entities, predicts combined relations, and normalizes the result with JioNLP.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; }
+      .main { fill: #eef6ff; stroke: #2563eb; stroke-width: 2; rx: 14; }
+      .stage { fill: #ffffff; stroke: #64748b; stroke-width: 2; rx: 12; }
+      .chip-date { fill: #dcfce7; stroke: #16a34a; stroke-width: 1.5; rx: 7; }
+      .chip-time { fill: #fef3c7; stroke: #d97706; stroke-width: 1.5; rx: 7; }
+      .chip-rel { fill: #e0e7ff; stroke: #4f46e5; stroke-width: 1.5; rx: 7; }
+      .arrow { stroke: #334155; stroke-width: 2.4; fill: none; marker-end: url(#arrow); }
+      .title { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0f172a; }
+      .h { font: 700 19px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111827; }
+      .text { font: 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #334155; }
+      .small { font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #475569; }
+      .mono { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #111827; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1220" height="520"/>
+  <text class="title" x="44" y="50">Kamfu 自动订餐时间理解流水线</text>
+  <text class="text" x="44" y="82">目标：把口语订餐表达中的日期和时间片段，转换成系统可使用的标准日期。</text>
+
+  <rect class="stage" x="44" y="130" width="210" height="142"/>
+  <text class="h" x="70" y="165">用户表达</text>
+  <text class="mono" x="70" y="202">“今日下昼送饭”</text>
+  <text class="small" x="70" y="235">粤语 / 方言 / 相对时间</text>
+
+  <line class="arrow" x1="254" y1="201" x2="316" y2="201"/>
+
+  <rect class="main" x="330" y="112" width="240" height="178"/>
+  <text class="h" x="360" y="150">1. 实体识别</text>
+  <text class="text" x="360" y="184">spaCy 自定义 NER</text>
+  <rect class="chip-date" x="360" y="212" width="82" height="32"/>
+  <text class="mono" x="378" y="234">DATE</text>
+  <rect class="chip-time" x="456" y="212" width="82" height="32"/>
+  <text class="mono" x="474" y="234">TIME</text>
+  <text class="small" x="360" y="270">训练数据通过时间实体替换增强</text>
+
+  <line class="arrow" x1="570" y1="201" x2="632" y2="201"/>
+
+  <rect class="main" x="646" y="112" width="250" height="178"/>
+  <text class="h" x="676" y="150">2. 关系判定</text>
+  <text class="text" x="676" y="184">实体向量池化 + 拼接</text>
+  <rect class="chip-rel" x="676" y="212" width="126" height="32"/>
+  <text class="mono" x="694" y="234">combined</text>
+  <text class="small" x="676" y="270">判断“今日”和“下昼”是否合并</text>
+
+  <line class="arrow" x1="896" y1="201" x2="958" y2="201"/>
+
+  <rect class="main" x="972" y="112" width="204" height="178"/>
+  <text class="h" x="1002" y="150">3. 日期归一化</text>
+  <text class="text" x="1002" y="184">JioNLP parse_time</text>
+  <text class="mono" x="1002" y="226">今日下昼</text>
+  <text class="small" x="1002" y="270">输出标准日期字段</text>
+
+  <rect class="panel" x="72" y="346" width="330" height="116"/>
+  <text class="h" x="100" y="382">训练与迭代</text>
+  <text class="text" x="100" y="414">错误样本回收 -> 实体词表补充</text>
+  <text class="text" x="100" y="442">重新训练 NER / 关系模型</text>
+
+  <rect class="panel" x="446" y="346" width="330" height="116"/>
+  <text class="h" x="474" y="382">可解释中间结果</text>
+  <text class="text" x="474" y="414">实体边界、关系矩阵、合并结果</text>
+  <text class="text" x="474" y="442">每一步都能单独排查错误</text>
+
+  <rect class="panel" x="820" y="346" width="330" height="116"/>
+  <text class="h" x="848" y="382">验收结果</text>
+  <text class="text" x="848" y="414">内部测试集 300+ 条</text>
+  <text class="text" x="848" y="442">准确率 0.78 -> 0.96</text>
+</svg>
