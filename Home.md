@@ -1,46 +1,46 @@
-# 何贞元 | Data Science / NLP Portfolio
+# Zhenyuan He | Data Science / NLP Portfolio
 
-[English Version](https://github.com/suqanch/My_Portfolio/wiki/English-Home)
+[中文版本](https://github.com/suqanch/My_Portfolio/wiki/Chinese-Home)
 
-我关注的是一类很实际的问题：当输入是口语、长文档或大规模证据库时，系统怎样才能找到可靠信息，并把结果做成可检查、可评估、可接入业务流程的输出。
+I work on NLP and data systems that turn messy language, long documents, and large evidence collections into outputs that can be inspected, evaluated, and used by downstream workflows.
 
-这个 portfolio 收录了三个项目：实习中的订餐时间理解模块、毕业设计中的多模态文档问答 benchmark，以及课程项目中的气候事实核查系统。它们的共同点不是单纯追求更大的模型，而是在数据有限、证据复杂或评估困难的场景里，把任务拆清楚，并通过检索、抽取、重排、归一化或质检流程提高系统稳定性。
+This portfolio includes three projects: a time understanding module from an industry internship, a multimodal document QA benchmark from my capstone project, and a climate fact-checking system from a course project. Across these projects, my focus has been on defining the task clearly, building reliable retrieval or extraction pipelines, and making the result measurable rather than only fluent.
 
-## 精选项目
+## Selected Projects
 
-### 1. Kamfu 自动订餐时间理解系统
+### 1. Kamfu Automatic Meal Ordering Time Understanding System
 
-**关键词：** 信息抽取、时间理解、spaCy NER、关系判定、BERT 表征、JioNLP、日期归一化
+**Keywords:** information extraction, time understanding, spaCy NER, relation classification, BERT representations, JioNLP, date normalization
 
-广东金赋科技实习项目。自动订餐系统需要从用户的口语请求中识别日期和时间，例如“今日下昼”“听晚七点后”。通用工具能识别一部分词，但在粤语、方言和不完整表达上不稳定。
+Industry internship project at Guangdong Kamfu Technology. The ordering system needed to understand dates and times in short spoken requests such as "今日下昼" and "听晚七点后". General-purpose tools handled some expressions, but they were unstable on Cantonese, dialectal phrases, and incomplete time expressions.
 
-我把任务拆成 DATE / TIME 实体识别、实体间 `combined` 关系判定、日期归一化三个步骤，并通过错误样本回收补充训练数据。内部验收准确率从 0.78 提升到 0.96。
+I split the task into DATE / TIME entity recognition, `combined` relation classification, and date normalization. With error-case recycling and controlled data augmentation, internal validation accuracy improved from 0.78 to 0.96.
 
-[查看项目](https://github.com/suqanch/My_Portfolio/wiki/Kamfu-自动订餐时间理解系统)
+[View Project](https://github.com/suqanch/My_Portfolio/wiki/Kamfu-Time-Understanding-System)
 
-### 2. Multi-QS 多模态文档问答与证据匹配 Benchmark
+### 2. Multi-QS Multimodal Document QA and Evidence Matching Benchmark
 
-**关键词：** 多模态文档理解、LVLM 评测、LaTeX 解析、文本 / 图像证据匹配、QA2D、AlignScore、Qwen、LLaVA
+**Keywords:** multimodal document understanding, LVLM evaluation, LaTeX parsing, textual / visual evidence matching, QA2D, AlignScore, Qwen, LLaVA
 
-毕业设计项目。它不是只评估模型“能不能回答”，而是评估模型能不能找到回答所依据的正文段落、图像和表格。
+Capstone project. Multi-QS evaluates not only whether a model can answer a question, but whether it can locate the paragraphs, figures, and tables that support that answer.
 
-我从 50 篇 arXiv 论文构建了 170 组 question-summary 样本，保留问题意图、文本证据、视觉证据和 grounded summary，并用 Qwen2.5-VL-7B 与 LLaVA-OneVision-1.5-8B 做基准评测。结果显示，模型生成的 summary 较忠实，但跨页证据定位仍然明显不足。
+I built a benchmark from 50 arXiv papers with 170 question-summary samples. Each sample keeps the question intent, textual evidence, visual evidence, and grounded summary. Benchmarking Qwen2.5-VL-7B and LLaVA-OneVision-1.5-8B showed a clear pattern: generated summaries were fairly faithful, but cross-page evidence localization remained weak.
 
-[查看项目](https://github.com/suqanch/My_Portfolio/wiki/Multi-QS-多模态文档问答与证据匹配-Benchmark)
+[View Project](https://github.com/suqanch/My_Portfolio/wiki/Multi-QS-Multimodal-Document-QA-and-Evidence-Matching-Benchmark)
 
-### 3. 气候领域事实核查系统
+### 3. Climate Fact-Checking System
 
-**关键词：** 事实核查、RAG、SimCSE、FAISS、BERTopic、BM25、MiniLM、cross-encoder reranking、TinyLlama
+**Keywords:** fact checking, RAG, SimCSE, FAISS, BERTopic, BM25, MiniLM, cross-encoder reranking, TinyLlama
 
-课程团队项目。任务是在约 120 万条证据中，为气候相关 claim 找到 Top-5 证据，再判断 claim 的真实性标签。
+Team course project. The task was to retrieve Top-5 evidence from around 1.2 million passages for a climate-related claim, then predict the claim label.
 
-我主要负责 SimCSE 检索、FAISS + perplexity 过滤、BERTopic 探索和 compact LLM 判别实验。最终团队 pipeline 采用 BM25 与 MiniLM 混合召回、MiniLM cross-encoder 重排、TinyLlama 判别，development set 上 F-A HM 达到 0.283。
+My main work covered SimCSE retrieval, FAISS + perplexity filtering, BERTopic exploration, and compact LLM classification experiments. The final team pipeline used BM25 and MiniLM hybrid retrieval, MiniLM cross-encoder reranking, and TinyLlama classification, reaching 0.283 F-A HM on the development set.
 
-[查看项目](https://github.com/suqanch/My_Portfolio/wiki/气候领域事实核查系统)
+[View Project](https://github.com/suqanch/My_Portfolio/wiki/Climate-Fact-Checking-System)
 
-## 资料与联系方式
+## Materials and Contact
 
-- 中文简历：[PDF](assets/he-zhenyuan-resume-cn.pdf)
-- 英文简历：[PDF](assets/zhenyuan-he-resume-en.pdf)
-- 邮箱：mileshe2002@gmail.com
-- 代码仓库：[FactChecking_2025](https://github.com/suqanch/FactChecking_2025)
+- Chinese resume: [PDF](assets/he-zhenyuan-resume-cn.pdf)
+- English resume: [PDF](assets/zhenyuan-he-resume-en.pdf)
+- Email: mileshe2002@gmail.com
+- Code repository: [FactChecking_2025](https://github.com/suqanch/FactChecking_2025)

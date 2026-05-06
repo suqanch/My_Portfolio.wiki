@@ -1,6 +1,6 @@
 # Zhenyuan He | Data Science / NLP Portfolio
 
-[中文版本](https://github.com/suqanch/My_Portfolio/wiki/Home)
+[中文版本](https://github.com/suqanch/My_Portfolio/wiki/Chinese-Home)
 
 I work on NLP and data systems that turn messy language, long documents, and large evidence collections into outputs that can be inspected, evaluated, and used by downstream workflows.
 
